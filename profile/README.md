@@ -30,5 +30,5 @@ solo rules, it doesn't reinvent them.
 ---
 
 <div align="center">
-<sub>🎲 One pip. Zero bookkeeping.</sub>
+<sub>🎲 One pip. Zero bookkeeping. — <a href="https://kdc-solo.github.io">kdc-solo.github.io</a></sub>
 </div>
