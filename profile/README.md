@@ -17,9 +17,9 @@ and the cardboard stays on the table.
 
 | Game | Repo | What it does |
 |------|------|--------------|
-| 🏭 **Brass: Birmingham** | [brass-birmingham](https://github.com/KDC-Solo/brass-birmingham) | Solo companion for Brass: Birmingham |
 | 🪐 **Dune: War for Arrakis** | [dune-war-for-arrakis](https://github.com/KDC-Solo/dune-war-for-arrakis) | Automates the Mahdi Harkonnen AI |
 | 🔴 **On Mars** | [on-mars](https://github.com/KDC-Solo/on-mars) | Runs the Lacerda bot, cuts solo bookkeeping |
+| 🏭 **Brass: Birmingham** | [brass-birmingham](https://github.com/KDC-Solo/brass-birmingham) | Solo companion for Brass: Birmingham |
 
 ## How we build
 
