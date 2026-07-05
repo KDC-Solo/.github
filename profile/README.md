@@ -15,11 +15,11 @@ and the cardboard stays on the table.
 
 ## Projects
 
-| Game | Repo | What it does |
-|------|------|--------------|
-| 🪐 **Dune: War for Arrakis** | [dune-war-for-arrakis](https://github.com/KDC-Solo/dune-war-for-arrakis) | Automates the Mahdi Harkonnen AI |
-| 🔴 **On Mars** | [on-mars](https://github.com/KDC-Solo/on-mars) | Runs the Lacerda bot, cuts solo bookkeeping |
-| 🏭 **Brass: Birmingham** | [brass-birmingham](https://github.com/KDC-Solo/brass-birmingham) | Solo companion for Brass: Birmingham |
+| Game | App | Repo | What it does |
+|------|-----|------|--------------|
+| 🪐 **Dune: War for Arrakis** | [▶ Play](https://solo.kdc.sh/dune-war-for-arrakis/) | [dune-war-for-arrakis](https://github.com/KDC-Solo/dune-war-for-arrakis) | Automates the Mahdi Harkonnen AI |
+| 🔴 **On Mars** | [▶ Play](https://solo.kdc.sh/on-mars/) | [on-mars](https://github.com/KDC-Solo/on-mars) | Runs the Lacerda bot, cuts solo bookkeeping |
+| 🏭 **Brass: Birmingham** | [▶ Play](https://solo.kdc.sh/brass-birmingham/) | [brass-birmingham](https://github.com/KDC-Solo/brass-birmingham) | Solo companion for Brass: Birmingham |
 
 ## How we build
 
@@ -30,5 +30,5 @@ solo rules, it doesn't reinvent them.
 ---
 
 <div align="center">
-<sub>🎲 One pip. Zero bookkeeping. — <a href="https://kdc-solo.github.io">kdc-solo.github.io</a></sub>
+<sub>🎲 One pip. Zero bookkeeping. — <a href="https://solo.kdc.sh">solo.kdc.sh</a></sub>
 </div>
